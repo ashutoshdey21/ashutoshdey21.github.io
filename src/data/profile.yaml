@@ -18,11 +18,11 @@ education:
   - { degree: "Master of Science in Computer Software Engineering", org: Arizona State University, end: 2021-05 }
   - { degree: "Bachelor of Technology in Computer Science & Engineering", org: SRM University, end: 2015-05 }
 skills:
-  languages: [Java, Python, JavaScript/TypeScript]
-  frameworks: [Micronaut, Spring Boot, Node.js, React]
-  data: [PostgreSQL, Redis, MongoDB, MySQL, DynamoDB]
-  cloud: [GCP (CloudSQL, Pub/Sub, Cloud Tasks, GKE), AWS (SQS, SNS, STS, Lambda, API Gateway, Cognito, S3, IAM)]
-  practices: [REST and GraphQL APIs, event-driven systems, Terraform, CI/CD, K6 load testing, AI-assisted development with Claude Code]
+  languages: [Java, Python, JavaScript/TypeScript, SQL]
+  frameworks and testing: [Micronaut, Spring Boot, Node.js, React, GraphQL, JUnit, Mockito, K6, WireMock]
+  data: [PostgreSQL, Redis, MongoDB, MySQL, DynamoDB, BigQuery]
+  cloud: [GCP (CloudSQL, Pub/Sub, Cloud Tasks, BigQuery, GKE, IAM), AWS (SQS, SNS, STS, Lambda, API Gateway, Cognito, S3, IAM, Secrets Manager, CloudWatch), Terraform, CircleCI]
+  architecture and practices: [Microservices, event-driven architecture, REST and GraphQL APIs, PostgreSQL advisory locks, circuit breakers, retry and dead-letter handling, change data capture, read replicas, CI/CD, AI-assisted development with Claude Code]
 certifications:
   - { name: ChatGPT Prompt Engineering for Developers, issuer: DeepLearning.AI, date: 2025-03 }
   - { name: Building Systems with the ChatGPT API, issuer: DeepLearning.AI, date: 2025-03 }

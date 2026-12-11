@@ -19,7 +19,7 @@ tldr:
 
 ## Problem
 
-In the service behind a content marketplace, where tenants install and export content, multiple tasks for the same tenant could run in parallel. During export and install workflows that meant row-level conflicts and a real risk of data corruption.
+In the service behind a content marketplace used by roughly 10K businesses, where tenants install and export content, multiple tasks for the same tenant could run in parallel. During export and install workflows that meant row-level conflicts and a real risk of data corruption.
 
 ## Constraints
 

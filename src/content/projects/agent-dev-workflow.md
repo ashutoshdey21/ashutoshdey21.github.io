@@ -7,8 +7,8 @@ short: Multi-agent ticket-to-PR workflow
 hook: Five Claude Code agents take a Jira ticket to a pull request, each limited to the tools its job needs.
 stats:
   - { value: "100+", label: "tickets, by my estimate" }
+  - { value: "~40%", label: "higher sprint velocity on medium-to-large tickets, by my estimate" }
   - { value: "~30%", label: "shorter time to merge, by my estimate" }
-  - { value: "5", label: "agents, with my approval at every phase" }
 tldr:
   - "**Capability removal:** the reviewer cannot run builds; the shipping agent cannot edit code."
   - "**Bounded loops:** builds retry three times and fix loops stop after three passes, then halt."
@@ -25,9 +25,10 @@ A custom Claude Code slash command, `/dev-workflow <ticket>`, that I built for a
 - Two surviving runs show the loop end to end: one reached Ready after **2 remediation passes**; the other reached Ready in **0 passes** and opened a draft PR of **23 files, +585 / −160 lines**.
 
 - **Over 100 tickets** taken through the pipeline, by my estimate.
+- **About 40% higher developer velocity per sprint** on medium-to-large tickets, by my estimate.
 - **Roughly 30% shorter time to merge** on PRs it produced, by my estimate.
 
-The last two are my own estimates, not measurements: run state is deleted after merge and nothing logs invocations.
+The last three are my own estimates, not measurements: run state is deleted after merge and nothing logs invocations.
 
 ## Pipeline
 
